@@ -2,10 +2,10 @@
 
 Official Homebrew Tap for CLI tools from [`aldifayol/cli-daily-apps`](https://github.com/aldifayol/cli-daily-apps).
 
-## Install `mendot-ringcutie`
+## Install `ringcutie`
 
 ```bash
-brew install aldifayol/tap/mendot-ringcutie
+brew install aldifayol/tap/ringcutie
 ```
 
 Dependencies automatically installed by Homebrew:

@@ -1,4 +1,4 @@
-class MendotRingcutie < Formula
+class Ringcutie < Formula
   desc "AI & offline loudness-based song/ringtone cutter CLI with interactive player"
   homepage "https://github.com/aldifayol/cli-daily-apps"
   version "0.1.0"
@@ -10,19 +10,19 @@ class MendotRingcutie < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/aldifayol/cli-daily-apps/releases/download/v#{version}/mendot-ringcutie-darwin-arm64.tar.gz"
+      url "https://github.com/aldifayol/cli-daily-apps/releases/download/v#{version}/ringcutie-darwin-arm64.tar.gz"
       sha256 "REPLACE_WITH_DARWIN_ARM64_SHA256"
     else
-      url "https://github.com/aldifayol/cli-daily-apps/releases/download/v#{version}/mendot-ringcutie-darwin-x64.tar.gz"
+      url "https://github.com/aldifayol/cli-daily-apps/releases/download/v#{version}/ringcutie-darwin-x64.tar.gz"
       sha256 "REPLACE_WITH_DARWIN_X64_SHA256"
     end
   end
 
   def install
-    bin.install "mendot-ringcutie"
+    bin.install "ringcutie"
   end
 
   test do
-    assert_match "mendot-ringcutie", shell_output("#{bin}/mendot-ringcutie --help")
+    assert_match "mendot-ringcutie", shell_output("#{bin}/ringcutie --help")
   end
 end
